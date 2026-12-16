@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 font-sans text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  /* Mathematical text is always left-to-right, even in the Persian interface. */
+  .math {
+    direction: ltr;
+    unicode-bidi: isolate;
+    text-align: left;
+    @apply font-mono;
+  }
+}
